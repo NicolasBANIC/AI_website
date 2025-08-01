@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Réalisations G.TRAVAUX - Découvrez nos projets de rénovation après sinistre. Galerie photos avant-après de nos chantiers.">
+    <title>Nos Réalisations - G.TRAVAUX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1>G.TRAVAUX</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="realisations.html" class="nav-link active">Réalisations</a></li>
+                    <li><a href="tarifs.html" class="nav-link">Tarifs</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="hero-background realisations-bg"></div>
+        <div class="hero-content">
+            <div class="container">
+                <h1 class="hero-title" data-aos="fade-up">Nos Réalisations</h1>
+                <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">Découvrez quelques-uns de nos projets de rénovation après sinistre</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="portfolio-filters">
+        <div class="container">
+            <div class="filter-buttons" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">Tous les projets</button>
+                <button class="filter-btn" data-filter="peinture">Peinture</button>
+                <button class="filter-btn" data-filter="maconnerie">Maçonnerie</button>
+                <button class="filter-btn" data-filter="salle-bain">Salle de bain</button>
+                <button class="filter-btn" data-filter="isolation">Isolation</button>
+                <button class="filter-btn" data-filter="sols">Revêtements</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery -->
+    <section class="portfolio-gallery">
+        <div class="container">
+            <div class="portfolio-grid">
+                <!-- Projet 1 - Rénovation complète après incendie -->
+                <div class="portfolio-item" data-category="maconnerie peinture" data-aos="fade-up">
+                    <div class="portfolio-image">
+                        <img src="images/realisation-1.jpg" alt="Rénovation complète après incendie" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Rénovation complète après incendie</h3>
+                                <p>Maçonnerie • Peinture • Lyon</p>
+                                <button class="portfolio-btn" data-project="1">Voir le projet</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 2 - Rénovation salle de bain après dégât des eaux -->
+                <div class="portfolio-item" data-category="salle-bain sols" data-aos="fade-up" data-aos-delay="100">
+                    <div class="portfolio-image">
+                        <img src="images/realisation-2.jpg" alt="Rénovation salle de bain après dégât des eaux" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Salle de bain après dégât des eaux</h3>
+                                <p>Plomberie • Carrelage • Marseille</p>
+                                <button class="portfolio-btn" data-project="2">Voir le projet</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 3 - Isolation et peinture après sinistre -->
+                <div class="portfolio-item" data-category="isolation peinture" data-aos="fade-up" data-aos-delay="200">
+                    <div class="portfolio-image">
+                        <img src="images/realisation-3.jpg" alt="Isolation et peinture après sinistre" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Isolation et peinture</h3>
+                                <p>Isolation • Peinture • Toulouse</p>
+                                <button class="portfolio-btn" data-project="3">Voir le projet</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 4 - Réparation mur porteur -->
+                <div class="portfolio-item" data-category="maconnerie" data-aos="fade-up" data-aos-delay="300">
+                    <div class="portfolio-image">
+                        <img src="images/realisation-4.jpg" alt="Réparation mur porteur" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Réparation mur porteur</h3>
+                                <p>Maçonnerie • Gros œuvre • Nantes</p>
+                                <button class="portfolio-btn" data-project="4">Voir le projet</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 5 - Pose parquet après sinistre -->
+                <div class="portfolio-item" data-category="sols" data-aos="fade-up" data-aos-delay="400">
+                    <div class="portfolio-image">
+                        <img src="images/realisation-5.jpg" alt="Pose parquet après sinistre" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Pose parquet après sinistre</h3>
+                                <p>Parquet • Finitions • Bordeaux</p>
+                                <button class="portfolio-btn" data-project="5">Voir le projet</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 6 - Rénovation façade -->
+                <div class="portfolio-item" data-category="peinture maconnerie" data-aos="fade-up" data-aos-delay="500">
+                    <div class="portfolio-image">
+                        <img src="images/realisation-6.jpg" alt="Rénovation façade" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Rénovation façade</h3>
+                                <p>Façade • Peinture • Lille</p>
+                                <button class="portfolio-btn" data-project="6">Voir le projet</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div class="project-modal" id="projectModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">×</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Content will be loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content" data-aos="fade-up">
+                <h2>Votre projet de rénovation nous intéresse</h2>
+                <p>Contactez-nous pour discuter de votre projet et obtenir un devis personnalisé</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">DEMANDER UN DEVIS</a>
+                    <a href="services.html" class="btn btn-outline">Nos services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>G.TRAVAUX</h3>
+                    <p>Spécialiste de la rénovation après sinistre partout en France</p>
+                    <div class="footer-contact">
+                        <p><strong>Adresse :</strong><br>3 rue du Vingt-Deux Novembre<br>67000 Strasbourg, France</p>
+                        <p><strong>Téléphone :</strong> 03 88 12 34 56</p>
+                        <p><strong>Email :</strong> contact@g-travaux.com</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Peinture et Décoration</a></li>
+                        <li><a href="services.html">Plâtrerie et Enduits</a></li>
+                        <li><a href="services.html">Maçonnerie et Gros œuvre</a></li>
+                        <li><a href="services.html">Revêtements de sols</a></li>
+                        <li><a href="services.html">Électricité et Plomberie</a></li>
+                        <li><a href="services.html">Isolation et Aménagements</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="tarifs.html">Tarifs</a></li>
+                        <li><a href="realisations.html">Réalisations</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="mentions-legales.html">Mentions légales</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Horaires</h4>
+                    <p><strong>Lundi - Vendredi :</strong><br>8h00 - 18h00</p>
+                    <p><strong>Samedi :</strong><br>9h00 - 17h00</p>
+                    <p><strong>Urgences :</strong><br>24h/24 - 7j/7</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 G.TRAVAUX. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbox -->
+    <div class="chatbox-toggle" id="chatboxToggle">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+        </svg>
+    </div>
+
+    <div class="chatbox" id="chatbox">
+        <div class="chatbox-header">
+            <h4>Questions fréquentes</h4>
+            <button class="chatbox-close" id="chatboxClose">×</button>
+        </div>
+        <div class="chatbox-content">
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <button class="faq-question">Intervenez-vous partout en France ?</button>
+                    <div class="faq-answer">
+                        <p>Oui, nous intervenons sur tout le territoire français pour les travaux de rénovation après sinistre.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Quels sont vos délais d'intervention ?</button>
+                    <div class="faq-answer">
+                        <p>Pour les urgences, nous intervenons dans les 24h. Pour les autres travaux, les délais varient selon la complexité du projet.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Proposez-vous des garanties ?</button>
+                    <div class="faq-answer">
+                        <p>Tous nos travaux sont couverts par une garantie décennale et nous sommes assurés responsabilité civile professionnelle.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Le devis est-il gratuit ?</button>
+                    <div class="faq-answer">
+                        <p>Oui, nous établissons un devis détaillé et personnalisé gratuitement, sans engagement de votre part.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Travaillez-vous avec les assurances ?</button>
+                    <div class="faq-answer">
+                        <p>Oui, nous avons l'habitude de travailler avec les compagnies d'assurance pour les sinistres et pouvons vous accompagner dans vos démarches.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="chatbox-contact">
+                <p>Une autre question ?</p>
+                <a href="contact.html" class="btn btn-small">Contactez-nous</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
